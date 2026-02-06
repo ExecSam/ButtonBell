@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Call Button</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Need help?</h1>
+    <p class="subtitle">Press the button to send an alert</p>
+    <button type="button" id="alertBtn" aria-label="Press to send alert">
+      <span id="btnLabel">Press to alert</span>
+    </button>
+    <p id="status" class="status" aria-live="polite"></p>
+  </main>
+  <script>
+    window.BUTTONBELL_API_KEY = __API_KEY__;
+  </script>
+  <script src="app.js"></script>
+</body>
+</html>

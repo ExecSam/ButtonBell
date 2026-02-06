@@ -206,8 +206,8 @@ def status_text():
 
 def make_menu():
     return pystray.Menu(
-        pystray.MenuItem(lambda: f"Status: {connection_state}", None, enabled=False),
-        pystray.MenuItem(lambda: status_text(), None, enabled=False),
+        pystray.MenuItem(lambda _: f"Status: {connection_state}", None, enabled=False),
+        pystray.MenuItem(lambda _: status_text(), None, enabled=False),
         pystray.Menu.SEPARATOR,
         pystray.MenuItem("Test notification", on_test_notification),
         pystray.MenuItem(
